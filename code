@@ -1,0 +1,17 @@
+#pragma once
+// Pins (change to match your wiring)
+const int SENSOR_PIN = 34;   // LM358 output (ADC1)
+const int SERVO_PIN  = 18;   // MG996R signal
+const int SDA_PIN    = 21;   // OLED SDA
+const int SCL_PIN    = 22;   // OLED SCL
+
+// Calibration: replace with YOUR measured millivolts
+const float CAL1_PPM = 100.0,  CAL1_MV = 1800.0;
+const float CAL2_PPM = 1000.0, CAL2_MV = 1500.0;
+
+const float LIMIT_PPM = 250.0;  // IS 10500 acceptable chloride limit
+const float FRESH_PPM = 50.0;   // chloride of blending water (measure it)
+
+// Servo angles
+const int ANGLE_FRESH = 0;      // 100% fresh water
+const int ANGLE_TANK  = 90;     // 100% tank water
